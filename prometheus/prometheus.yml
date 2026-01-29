@@ -1,0 +1,10 @@
+global:
+  scrape_interval: 15s
+
+scrape_configs:
+  - job_name: 'linux_servers'
+    static_configs:
+      - targets:
+        - 172.20.0.199:9100
+        - 172.20.0.222:9100
+
